@@ -6,21 +6,20 @@ author: TOGN
 tags: [sustainability, biking, infrastructure, trails]
 ---
 
-Tualatin City teams and contractors repaved the Natchez Ct entrance of the [Tualatin River Greenway Trail ](https://www.tualatinoregon.gov/recreation/tualatin-river-greenway-trail) at mile marker 0 and removed a problem tree. 
+Tualatin City teams and contractors repaved the Natchez Ct entrance of the [Tualatin River Greenway Trail](https://www.tualatinoregon.gov/recreation/tualatin-river-greenway-trail) at mile marker 0 and removed a problem tree.
 
 | Before | After               |
 | ------ | ------------------- |
 | ![](before-resurface.jpeg)       | ![](resurface.jpeg) |
 
 This particular part of the trail has a steep incline so the pothole can be quite the hazard for cyclists or other wheeled users. And so the resurfacing is a huge improvement to the safety of the trail. In fact, in part, the trail repavement was because our young kid crashed on the trail while she was trying to stay to the right of some other users coming up the hill and miscalculated the size of the pothole.
-
 So, she and us wrote this letter:
 
 > Dear Councilor Valerie Pratt-
 > 
 > We met a few months ago and chatted about Tualatin parks and our move to Tualatin. My wife, Nisha, is joining the parks advisory committee.
 > 
-> Today, I am writing on behalf of our daughter and a letter written by her. She recently had a full over the handle bars crash using the Tualatin River Greenway Trail due to some rather large unaddressed potholes on the trail. 
+> Today, I am writing on behalf of our daughter and a letter written by her. She recently had a full over the handle bars crash using the Tualatin River Greenway Trail due to some rather large unaddressed potholes on the trail.
 > 
 > We moved to Tualatin partially due to the great access our neighborhood has to the library and shopping areas on protected bike/ped trails without interacting with traffic. So, we have a strong interest in their continued maintenance. If there is a way we can help to organize or prioritize this maintenance please let us know.
 > 
