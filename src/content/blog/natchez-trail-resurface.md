@@ -12,7 +12,7 @@ Tualatin City teams and contractors repaved the Natchez Ct entrance of the [Tual
 | ------ | ------------------- |
 | ![](before-resurface.jpeg)       | ![](resurface.jpeg) |
 
-This particular part of the trail has a steep incline so the pot hole can be quite the hazard for cyclists or other wheeled users. And so the resurfacing is a huge improvement to the safety of the trail. In fact, in part, the trail repavement was because our young kid crashed on the trail  trying to stay to the right of some other users coming up the hit hill and miscalculated the size of the pothole.
+This particular part of the trail has a steep incline so the pot hole can be quite the hazard for cyclists or other wheeled users. And so the resurfacing is a huge improvement to the safety of the trail. In fact, in part, the trail repavement was because our young kid crashed on the trail while she was trying to stay right of some other users coming up the hill and miscalculated the size of the pothole.
 
 So, she and us wrote this letter:
 
