@@ -6,6 +6,7 @@ node_modules/
 
 # generated types
 src/env.d.ts
+.astro/
 
 # OS
 .DS_Store
