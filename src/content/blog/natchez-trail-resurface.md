@@ -8,9 +8,16 @@ tags: [sustainability, biking, infrastructure, trails]
 
 Tualatin City teams and contractors repaved the Natchez Ct entrance of the [Tualatin River Greenway Trail](https://www.tualatinoregon.gov/recreation/tualatin-river-greenway-trail) at mile marker 0 and removed a problem tree.
 
-| Before | After               |
-| ------ | ------------------- |
-| ![](before-resurface.jpeg)       | ![](resurface.jpeg) |
+<div class="before-after">
+  <figure>
+    <img src="/blog/natchez-trail-resurface/before-resurface.jpeg" alt="The Natchez entrance path before resurfacing, with a large pothole on a steep incline" />
+    <figcaption>Before — pothole at the Natchez entrance</figcaption>
+  </figure>
+  <figure>
+    <img src="/blog/natchez-trail-resurface/resurface.jpeg" alt="The same path after resurfacing, now smooth and even" />
+    <figcaption>After — freshly paved</figcaption>
+  </figure>
+</div>
 
 This particular part of the trail has a steep incline so the pothole can be quite the hazard for cyclists or other wheeled users. And so the resurfacing is a huge improvement to the safety of the trail. In fact, in part, the trail repavement was because our young kid crashed on the trail while she was trying to stay to the right of some other users coming up the hill and miscalculated the size of the pothole.
 So, she and us wrote this letter:
@@ -43,4 +50,4 @@ So, she and us wrote this letter:
 
 For our child it was a powerful example of how she can be involved in improving the things around her. And for us it was an example of how responsive the City of Tualatin can be to citizen requests. Thank you to the City of Tualatin Councilors, Dustin Schull and Tualatin Parks and Rec, and the Tualatin Parks Advisory Committee for hearing out the issue and taking action.
 
-![smile](smile.jpeg)
+![smile](/blog/natchez-trail-resurface/smile.jpeg)

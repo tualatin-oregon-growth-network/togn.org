@@ -131,6 +131,34 @@ const { title, description = 'Tualatin Oregon Growth Network — supporting sust
       }
 
       footer a { color: var(--green-light); }
+
+      /* Before/after image pairs — side by side, stacking on narrow screens */
+      .before-after {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+        margin: 1.5rem 0;
+      }
+
+      .before-after figure { margin: 0; }
+
+      .before-after img {
+        display: block;
+        width: 100%;
+        height: auto;
+        border-radius: 6px;
+      }
+
+      .before-after figcaption {
+        font-size: 0.875rem;
+        color: var(--text-light);
+        text-align: center;
+        margin-top: 0.5rem;
+      }
+
+      @media (max-width: 600px) {
+        .before-after { grid-template-columns: 1fr; }
+      }
     </style>
   </head>
   <body>
